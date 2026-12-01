@@ -38,7 +38,7 @@ Total: **384,558** lines of code across **171** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 521 · **Forks**: 42 · **Open issues**: 79 · **Contributors**: 25
+- **Stars**: 522 · **Forks**: 42 · **Open issues**: 79 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **384,558** lines of code across **171** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 4 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 4 | 17 | 2 | 0 | 2 | 23 |
-| 90d | 2026-09-01 | 15 | 85 | 2 | 20 | 2 | 248 |
-| last180d | 2026-06-03 | 19 | 106 | 2 | 22 | 2 | 335 |
-| 360d | 2025-12-05 | 34 | 174 | 2 | 26 | 2 | 440 |
-| last720d | 2024-12-10 | 60 | 275 | 2 | 43 | 2 | 887 |
+| 30d | 2026-11-01 | 1 | 2 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 4 | 17 | 2 | 0 | 2 | 23 |
+| 90d | 2026-09-02 | 15 | 83 | 2 | 20 | 2 | 248 |
+| last180d | 2026-06-04 | 19 | 106 | 2 | 22 | 2 | 335 |
+| 360d | 2025-12-06 | 33 | 174 | 2 | 26 | 2 | 440 |
+| last720d | 2024-12-11 | 60 | 275 | 2 | 43 | 2 | 887 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for octocov lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:36:19Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:07:02Z._

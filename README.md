@@ -42,18 +42,18 @@ Total: **384,558** lines of code across **171** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 194 · **Merged PRs**: 631 · **Open PRs**: 3 · **Closed issues**: 77 · **Open issues**: 2 · **Commits**: 2719
+- **Releases**: 194 · **Merged PRs**: 632 · **Open PRs**: 3 · **Closed issues**: 77 · **Open issues**: 2 · **Commits**: 2721
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 2 | 3 | 0 | 0 | 2 |
-| last60d | 2026-10-14 | 2 | 11 | 3 | 0 | 1 | 15 |
-| 90d | 2026-09-14 | 12 | 60 | 3 | 6 | 2 | 142 |
-| last180d | 2026-06-16 | 19 | 107 | 3 | 22 | 2 | 335 |
-| 360d | 2025-12-18 | 32 | 171 | 3 | 26 | 2 | 437 |
-| last720d | 2024-12-23 | 59 | 274 | 3 | 42 | 2 | 883 |
+| 30d | 2026-11-14 | 0 | 3 | 3 | 0 | 0 | 3 |
+| last60d | 2026-10-15 | 2 | 12 | 3 | 0 | 1 | 16 |
+| 90d | 2026-09-15 | 12 | 61 | 3 | 6 | 2 | 143 |
+| last180d | 2026-06-17 | 19 | 108 | 3 | 22 | 2 | 336 |
+| 360d | 2025-12-19 | 32 | 172 | 3 | 26 | 2 | 438 |
+| last720d | 2024-12-24 | 59 | 275 | 3 | 42 | 2 | 885 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for octocov lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:33:44Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:54:36Z._

@@ -48,12 +48,12 @@ Total: **384,558** lines of code across **171** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 3 | 3 | 0 | 0 | 3 |
-| last60d | 2026-11-01 | 1 | 5 | 3 | 0 | 0 | 5 |
-| 90d | 2026-10-02 | 4 | 20 | 3 | 0 | 2 | 27 |
-| last180d | 2026-07-04 | 19 | 108 | 3 | 22 | 2 | 335 |
-| 360d | 2026-01-05 | 32 | 172 | 3 | 26 | 2 | 438 |
-| last720d | 2025-01-10 | 59 | 274 | 3 | 42 | 2 | 884 |
+| 30d | 2026-12-02 | 0 | 3 | 3 | 0 | 0 | 3 |
+| last60d | 2026-11-02 | 1 | 4 | 3 | 0 | 0 | 5 |
+| 90d | 2026-10-03 | 4 | 20 | 3 | 0 | 2 | 27 |
+| last180d | 2026-07-05 | 19 | 107 | 3 | 22 | 2 | 335 |
+| 360d | 2026-01-06 | 32 | 172 | 3 | 26 | 2 | 438 |
+| last720d | 2025-01-11 | 59 | 274 | 3 | 42 | 2 | 884 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for octocov lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:06:52Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:37:20Z._

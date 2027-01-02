@@ -33,7 +33,7 @@ Total: **384,558** lines of code across **171** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.83.5` (2026-11-05)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2027-01-02
 - **Assets in release**: 13
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **384,558** lines of code across **171** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 194 · **Merged PRs**: 632 · **Open PRs**: 3 · **Closed issues**: 77 · **Open issues**: 2 · **Commits**: 2721
+- **Releases**: 194 · **Merged PRs**: 635 · **Open PRs**: 1 · **Closed issues**: 77 · **Open issues**: 2 · **Commits**: 2727
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 3 | 3 | 0 | 0 | 3 |
-| last60d | 2026-11-02 | 1 | 4 | 3 | 0 | 0 | 5 |
-| 90d | 2026-10-03 | 4 | 20 | 3 | 0 | 2 | 27 |
-| last180d | 2026-07-05 | 19 | 107 | 3 | 22 | 2 | 335 |
-| 360d | 2026-01-06 | 32 | 172 | 3 | 26 | 2 | 438 |
-| last720d | 2025-01-11 | 59 | 274 | 3 | 42 | 2 | 884 |
+| 30d | 2026-12-03 | 0 | 6 | 1 | 0 | 0 | 6 |
+| last60d | 2026-11-03 | 1 | 7 | 1 | 0 | 0 | 8 |
+| 90d | 2026-10-04 | 4 | 21 | 1 | 0 | 2 | 30 |
+| last180d | 2026-07-06 | 19 | 110 | 1 | 22 | 2 | 338 |
+| 360d | 2026-01-07 | 32 | 175 | 1 | 26 | 2 | 441 |
+| last720d | 2025-01-12 | 59 | 274 | 1 | 42 | 2 | 890 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for octocov lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:37:20Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:56:38Z._
